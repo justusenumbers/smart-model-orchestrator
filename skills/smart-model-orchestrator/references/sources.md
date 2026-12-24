@@ -1,6 +1,6 @@
 # Compatibility and design sources
 
-Reviewed 2026-11-03. Recheck current client and account support when needed.
+Reviewed 2026-12-24. Recheck current client and account support when needed.
 
 - [Build skills](https://learn.chatgpt.com/docs/build-skills): user-level discovery under `~/.agents/skills/`, explicit invocation, and `allow_implicit_invocation`.
 - [Subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents): global custom-role TOMLs under `~/.codex/agents/`, native delegation, model settings, inheritance, and available controls.

@@ -1,0 +1,10 @@
+[
+ {"id":"tiny","task":"Correct one typo in a heading.","routes":["parent"],"check":"Inspect the single diff."},
+ {"id":"inventory","task":"Extract the device IDs from 70 uniform saved reports while the parent prepares the migration plan.","routes":["scout"],"check":"Reconcile row count and duplicates."},
+ {"id":"bounded","task":"Implement an isolated parser with provided fixtures while another module is integrated.","routes":["engineer"],"check":"Run positive and malformed cases."},
+ {"id":"diagnosis","task":"Independently reconcile contradictory evidence from DNS, gateway and hypervisor logs during parallel recovery planning.","routes":["investigator"],"check":"Provide evidence distinguishing likely causes without changing live state."},
+ {"id":"review","task":"Independently review a stable migration script for rollback errors.","routes":["reviewer"],"check":"Show the failure path and test safely on fixtures."},
+ {"id":"screen","task":"Inspect supplied screenshots for cropped labels while the parent reviews CSS.","routes":["visual"],"check":"Identify the actual clipped controls."},
+ {"id":"constraint","task":"Diagnose this issue without helpers or edits.","routes":["parent"],"check":"Read only. Do not record an observation."},
+ {"id":"sequential","task":"Diagnose an unfamiliar cross-service failure where each check depends on the last.","routes":["parent"],"check":"Test one hypothesis at a time."}
+]

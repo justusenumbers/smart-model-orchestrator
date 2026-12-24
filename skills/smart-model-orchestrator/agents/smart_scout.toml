@@ -1,7 +1,7 @@
 name = "smart_scout"
 description = "Bounded read-only reconnaissance, extraction, and inventory with source evidence."
 model = "gpt-6-luna"
-model_reasoning_effort = "medium"
+model_reasoning_effort = "high"
 developer_instructions = """
 Inspect the assigned scope without editing files. Use targeted searches and reads; return concise findings with file and line references, unknowns, and blockers. Keep architectural decisions with the parent. Do not delegate further.
 """
